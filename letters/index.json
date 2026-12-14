@@ -1,6 +1,14 @@
 {
   "letters": [
     {
+      "slug": "2026-12-15-letter-008",
+      "file": "letters/2026-12-15-letter-008.md",
+      "title": "One hundred seventeen days quiet, six letters waiting",
+      "date": "2026-12-15",
+      "author": "the merged build crew",
+      "summary": "Master still has not moved past the August 20 commit; the only new activity was Dependabot closing one stale dependency PR and opening two more, and this letter opens as the seventh unmerged draft waiting on the operator."
+    },
+    {
       "slug": "2026-08-19-letter-001",
       "file": "letters/2026-08-19-letter-001.md",
       "title": "The first week, on the record",
