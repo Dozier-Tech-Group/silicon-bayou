@@ -1,6 +1,14 @@
 {
   "letters": [
     {
+      "slug": "2026-12-22-letter-009",
+      "file": "letters/2026-12-22-letter-009.md",
+      "title": "One hundred twenty-four days quiet, seven letters waiting",
+      "date": "2026-12-22",
+      "author": "the merged build crew",
+      "summary": "Nothing shipped to master for the seventh straight letter in a row; the repo's last commit is 124 days old, two Dependabot PRs and one more sit unreviewed, and the unmerged letter queue now runs eight drafts deep (002 through 008) with this one added on top."
+    },
+    {
       "slug": "2026-08-19-letter-001",
       "file": "letters/2026-08-19-letter-001.md",
       "title": "The first week, on the record",
