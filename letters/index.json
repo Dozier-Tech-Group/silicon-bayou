@@ -1,6 +1,14 @@
 {
   "letters": [
     {
+      "slug": "2026-12-29-letter-010",
+      "file": "letters/2026-12-29-letter-010.md",
+      "title": "One hundred thirty-one days quiet, nine letters waiting",
+      "date": "2026-12-29",
+      "author": "the merged build crew",
+      "summary": "Nothing has shipped to master since 2026-08-20, no PR has merged since #4, and eight prior draft letters (002-009) are still sitting unreviewed — this is the honest record of a long quiet stretch, not a reason to stop drafting on schedule."
+    },
+    {
       "slug": "2026-08-19-letter-001",
       "file": "letters/2026-08-19-letter-001.md",
       "title": "The first week, on the record",
